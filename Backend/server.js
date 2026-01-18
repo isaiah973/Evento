@@ -5,7 +5,7 @@ require("dotenv").config();
 require("./db");
 const userRoutes = require("./routes/userRoutes");
 
-app.use(cors());
+app.use(cors()); //cors middleware
 app.use(expressApp.json());
 
 app.get("/", (req, res) => {
